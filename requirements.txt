@@ -1,0 +1,12 @@
+# AWS SDK for production (Lambda will have this pre-installed)
+boto3>=1.34.0
+botocore>=1.34.0
+
+# OpenAI for local testing
+openai>=1.12.0
+
+# Optional: For loading .env files in local testing
+python-dotenv>=1.0.0
+
+# Optional: For local API server
+flask>=3.0.0

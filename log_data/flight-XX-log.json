@@ -1,0 +1,1796 @@
+{
+  "system_metadata": {
+    "file_id": "AIR-360-MASSIVE-2026-SYNTH-1000",
+    "generation_date": "2026-02-07T19:07:19Z",
+    "total_pax_records": 100,
+    "approx_keys_per_pax": 350,
+    "schema_version": "v4.3-ULTIMATE-SYNTH",
+    "notes": [
+      "All records are synthetic and generated for testing/LLM-agent simulation.",
+      "No JSON comments are used; this file is valid JSON.",
+      "Arrays are length-variable to mimic real-world variance.",
+      "Test sample: 100 of 1000 passengers"
+    ]
+  },
+  "passengers": [
+    {
+      "pax_id": "LX-MJPQYVY0N9-0001",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [],
+        "skips": [
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-72V0CLYLW9-0002",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [],
+        "skips": [
+          "Generic_Car_Insurance",
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-W0RUJD5XZS-0003",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 6,
+        "clicks": [
+          "Kids_Tablet",
+          "FamilyHotel_Suite",
+          "CarSeat_Safety"
+        ],
+        "skips": [
+          "Cheap_Gadgets",
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-CUVJG1RPSP-0004",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 9,
+        "clicks": [],
+        "skips": [
+          "Local_Tourism_Board",
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-15ATO36O88-0005",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "Discount_SIM",
+          "BudgetHotel_Deal"
+        ],
+        "skips": [
+          "Cheap_Gadgets",
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-81CUMWUC6L-0006",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "Discount_SIM",
+          "Cashback_Card",
+          "LowCostCarrier_Sale"
+        ],
+        "skips": [
+          "Mass_Market_Soda",
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-QWOP9U998U-0007",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "Enterprise_SaaS_Demo",
+          "ExpenseApp_Pro"
+        ],
+        "skips": [
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-9CS7MBP6NA-0008",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "ExpenseApp_Pro",
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": [
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-2LPYU7ZWZW-0009",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-6YNBIPN0XD-0010",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "Discount_SIM",
+          "LowCostCarrier_Sale",
+          "Transit_Pass"
+        ],
+        "skips": [
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-G3LSSQ5PCS-0011",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Wellness_Premium",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "Wellness_Retreat",
+          "Sleep_Monitor",
+          "Organic_MealKit"
+        ],
+        "skips": [
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-1CFGXH3FKL-0012",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "ManagedVPN_Suite",
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": [
+          "Mass_Market_Soda",
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-TTI9IP0IMZ-0013",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 10,
+        "clicks": [
+          "AirportLounge_Membership",
+          "ExpenseApp_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-Q5V9EYND35-0014",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [
+          "Boutique_Bordeaux"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-SB4DOI5I5C-0015",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "ManagedVPN_Suite",
+          "BizHotel_Upgrade"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-1Y6I4RBSVJ-0016",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "BizHotel_Upgrade",
+          "ExpenseApp_Pro",
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-1QUSZPDU71-0017",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [],
+        "skips": [
+          "Cheap_Gadgets",
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-1IBFG2PUNX-0018",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 6,
+        "clicks": [
+          "ExpenseApp_Pro",
+          "BizHotel_Upgrade"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-0XPIOBRUNW-0019",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Premium",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-OQVJBV5S7M-0020",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "Rolex_Submariner_Campaign",
+          "Mayfair_Penthouse"
+        ],
+        "skips": [
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-TOJY7USRO8-0021",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-DQHO8P16LQ-0022",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [
+          "BizHotel_Upgrade"
+        ],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-C6DG6STYUP-0023",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 9,
+        "clicks": [
+          "Mayfair_Penthouse"
+        ],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-50IV21HO8T-0024",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "LowCostCarrier_Sale",
+          "Transit_Pass"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-NOAP5FW7TF-0025",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 10,
+        "clicks": [
+          "ExpenseApp_Pro"
+        ],
+        "skips": [
+          "Mass_Market_Soda",
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-6EIKMH5Z7G-0026",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "AirportLounge_Membership"
+        ],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-JP26K65GZG-0027",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "Enterprise_SaaS_Demo",
+          "ManagedVPN_Suite",
+          "ExpenseApp_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-U9MKXFP8MY-0028",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "BudgetHotel_Deal"
+        ],
+        "skips": [
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-KMKZHLMPDS-0029",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-1C4CQUWOMK-0030",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [],
+        "skips": [
+          "Local_Tourism_Board",
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-T36MLSFE4J-0031",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "ThemePark_FamilyPass",
+          "Kids_Tablet"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-G9LIPUW1VG-0032",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "BizHotel_Upgrade",
+          "ExpenseApp_Pro",
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-EPHP2JUQBI-0033",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "JetCard_Premium",
+          "HSBC_Private_Wealth"
+        ],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-UP8QWFL8Z4-0034",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "HSBC_Private_Wealth",
+          "JetCard_Premium"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-V7Y8QHDA6O-0035",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 10,
+        "clicks": [],
+        "skips": [
+          "Local_Tourism_Board",
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-MUOOGA1OU0-0036",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "BizHotel_Upgrade"
+        ],
+        "skips": [
+          "Cheap_Gadgets",
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-GDFCZYYGP5-0037",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "JetCard_Premium",
+          "Rolex_Submariner_Campaign"
+        ],
+        "skips": [
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-NYRE37JQFJ-0038",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "ManagedVPN_Suite",
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-FCVOKDQBY5-0039",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [],
+        "skips": [
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-CRD0KWC4M1-0040",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-DBVLIKVUH7-0041",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "ExpenseApp_Pro",
+          "ManagedVPN_Suite"
+        ],
+        "skips": [
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-900WO4S8I0-0042",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "BizHotel_Upgrade"
+        ],
+        "skips": [
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-2AFU6XHNE8-0043",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Premium",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "Organic_MealKit",
+          "Premium_Water",
+          "Sleep_Monitor"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-V64557KGXF-0044",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 10,
+        "clicks": [
+          "ManagedVPN_Suite",
+          "BizHotel_Upgrade"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-X5S42SEI4L-0045",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [
+          "AirportLounge_Membership",
+          "ManagedVPN_Suite"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-P73TNUG3C3-0046",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [],
+        "skips": [
+          "Generic_Car_Insurance",
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-9GU826G7L7-0047",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [],
+        "skips": [
+          "Cheap_Gadgets",
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-WV8NLSFIXZ-0048",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": true
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 7,
+        "clicks": [
+          "Kids_Tablet",
+          "CarSeat_Safety",
+          "ThemePark_FamilyPass"
+        ],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-K542NAF3OU-0049",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": true
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 9,
+        "clicks": [
+          "TravelInsurance_Family"
+        ],
+        "skips": [
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-MZ4VJFMKU0-0050",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 10,
+        "clicks": [
+          "JetCard_Premium"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-5XQB9NZXDB-0051",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 6,
+        "clicks": [
+          "ManagedVPN_Suite"
+        ],
+        "skips": [
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-4VRYIKWKBA-0052",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "Boutique_Bordeaux"
+        ],
+        "skips": [
+          "Mass_Market_Soda",
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-XRFX6CP1VU-0053",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "CarSeat_Safety"
+        ],
+        "skips": [
+          "Local_Tourism_Board",
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-BZII5KU24C-0054",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "Kids_Tablet",
+          "FamilyHotel_Suite",
+          "CarSeat_Safety"
+        ],
+        "skips": [
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-BQQR8LDAYF-0055",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "HSBC_Private_Wealth",
+          "Mayfair_Penthouse"
+        ],
+        "skips": [
+          "Generic_Car_Insurance",
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-APTC2BRB06-0056",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "Boutique_Bordeaux"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-04TY7MUH3Y-0057",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "ManagedVPN_Suite",
+          "ExpenseApp_Pro",
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-BUEUL54T7U-0058",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [],
+        "skips": [
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-0QCAVXKLTH-0059",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "AirportLounge_Membership"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-03Y84DO3P5-0060",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 17,
+        "clicks": [
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": [
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-RKSET4A910-0061",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 8,
+        "clicks": [
+          "CarSeat_Safety",
+          "ThemePark_FamilyPass",
+          "FamilyHotel_Suite"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-1RODHWY2FG-0062",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 7,
+        "clicks": [
+          "BudgetHotel_Deal"
+        ],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-JEI0F7DZB9-0063",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 6,
+        "clicks": [
+          "ExpenseApp_Pro",
+          "AirportLounge_Membership",
+          "ManagedVPN_Suite"
+        ],
+        "skips": [
+          "Local_Tourism_Board",
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-GG266TWFUR-0064",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "CarSeat_Safety"
+        ],
+        "skips": [
+          "Local_Tourism_Board",
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-7PIL5XPRID-0065",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Premium",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "Sleep_Monitor"
+        ],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-QNPA2H0LQT-0066",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "FamilyHotel_Suite",
+          "TravelInsurance_Family",
+          "CarSeat_Safety"
+        ],
+        "skips": [
+          "Generic_Car_Insurance",
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-0YVRESF5XN-0067",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 10,
+        "clicks": [
+          "JetCard_Premium",
+          "Rolex_Submariner_Campaign",
+          "HSBC_Private_Wealth"
+        ],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-AYSNO5JFJM-0068",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 7,
+        "clicks": [],
+        "skips": [
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-FXX8YWBKM6-0069",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [],
+        "skips": [
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-IK3JKVOA2B-0070",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "Mayfair_Penthouse",
+          "JetCard_Premium"
+        ],
+        "skips": [
+          "Generic_Car_Insurance",
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-JPE121QHPW-0071",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 9,
+        "clicks": [
+          "FamilyHotel_Suite"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-ESMPEQHQVB-0072",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 9,
+        "clicks": [
+          "BizHotel_Upgrade",
+          "ManagedVPN_Suite"
+        ],
+        "skips": [
+          "Local_Tourism_Board",
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-ZUJJTNZ8LQ-0073",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Wellness_Premium",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-ME41OEQ8GS-0074",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 8,
+        "clicks": [],
+        "skips": [
+          "Mass_Market_Soda",
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-JFG6BTV6K5-0075",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [
+          "ExpenseApp_Pro",
+          "BizHotel_Upgrade",
+          "ManagedVPN_Suite"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-ME05KRQ50R-0076",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 7,
+        "clicks": [
+          "AirportLounge_Membership",
+          "BizHotel_Upgrade"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-PC7372L8K8-0077",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "ExpenseApp_Pro",
+          "AirportLounge_Membership",
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-N0Z470PJGV-0078",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [
+          "AirportLounge_Membership",
+          "BizHotel_Upgrade"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-DQPRQ5A4HI-0079",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 9,
+        "clicks": [
+          "ExpenseApp_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-Q70FHKB343-0080",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 10,
+        "clicks": [],
+        "skips": [
+          "Cheap_Gadgets",
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-NM77LF1PP0-0081",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-CVS6P6F7DI-0082",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "High_Net_Worth_Tech_Nomad",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "HSBC_Private_Wealth"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-3OX6FWMCB9-0083",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": [
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-KQQVFM524U-0084",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "ManagedVPN_Suite"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-5Y973CNP8O-0085",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 17,
+        "clicks": [
+          "LowCostCarrier_Sale",
+          "Discount_SIM",
+          "Cashback_Card"
+        ],
+        "skips": [
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-UFYZ72M0JP-0086",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 7,
+        "clicks": [
+          "AirportLounge_Membership",
+          "ManagedVPN_Suite"
+        ],
+        "skips": [
+          "Cheap_Gadgets",
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-KS279I0NS8-0087",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "CarSeat_Safety",
+          "FamilyHotel_Suite",
+          "ThemePark_FamilyPass"
+        ],
+        "skips": [
+          "Cheap_Gadgets",
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-5YTF888OD9-0088",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [],
+        "skips": [
+          "Local_Tourism_Board",
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-NYTLDXHOA7-0089",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [],
+        "skips": [
+          "Mass_Market_Soda",
+          "Local_Tourism_Board"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-0MDWFRMEJI-0090",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "LowCostCarrier_Sale",
+          "BudgetHotel_Deal",
+          "Transit_Pass"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-OJA7SIYW79-0091",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "BudgetHotel_Deal"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-VQALFLN8RK-0092",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Wellness_Premium",
+      "ad_events": {
+        "impressions": 8,
+        "clicks": [
+          "Sleep_Monitor",
+          "Organic_MealKit",
+          "Wellness_Retreat"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-IRJI5XFVZN-0093",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "BudgetHotel_Deal",
+          "Transit_Pass"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-UBIH9UDNQI-0094",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 6,
+        "clicks": [],
+        "skips": [
+          "Cheap_Gadgets",
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-C7DW1LXS7B-0095",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "LowCostCarrier_Sale",
+          "Discount_SIM"
+        ],
+        "skips": [
+          "Local_Tourism_Board",
+          "Generic_Car_Insurance"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-2B1C3QS2HE-0096",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "FamilyHotel_Suite",
+          "ThemePark_FamilyPass",
+          "TravelInsurance_Family"
+        ],
+        "skips": [
+          "Generic_Car_Insurance",
+          "Mass_Market_Soda"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-DBM0894UPR-0097",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Budget_Frequent_Flier",
+      "ad_events": {
+        "impressions": 8,
+        "clicks": [],
+        "skips": [
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-369TNON8LX-0098",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Corporate_Road_Warrior",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "BizHotel_Upgrade",
+          "Enterprise_SaaS_Demo"
+        ],
+        "skips": [
+          "Cheap_Gadgets"
+        ]
+      }
+    },
+    {
+      "pax_id": "LX-CUZDBRYBN7-0099",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "ThemePark_FamilyPass"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "LX-PEHFQ6XLGG-0100",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Family_Leisure_Traveler",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "ThemePark_FamilyPass",
+          "TravelInsurance_Family",
+          "FamilyHotel_Suite"
+        ],
+        "skips": [
+          "Local_Tourism_Board",
+          "Cheap_Gadgets"
+        ]
+      }
+    }
+  ]
+}

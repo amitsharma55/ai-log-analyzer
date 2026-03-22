@@ -1,0 +1,1486 @@
+{
+  "system_metadata": {
+    "file_id": "AIR-360-PREMIUM-2026-SYNTH-1000",
+    "generation_date": "2026-02-09T14:22:35Z",
+    "total_pax_records": 100,
+    "approx_keys_per_pax": 350,
+    "schema_version": "v4.3-ULTIMATE-SYNTH",
+    "notes": [
+      "All records are synthetic and generated for testing/LLM-agent simulation.",
+      "No JSON comments are used; this file is valid JSON.",
+      "Arrays are length-variable to mimic real-world variance.",
+      "Test sample: Premium segment travelers"
+    ]
+  },
+  "passengers": [
+    {
+      "pax_id": "PX-LUXURY001-0001",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "AMEX_Centurion",
+          "Rolex_Submariner",
+          "FiveStar_Resort"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY002-0002",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "AMEX_Centurion",
+          "FiveSeats_FirstClass",
+          "Private_Jet_Charter"
+        ],
+        "skips": [
+          "Budget_Hotel"
+        ]
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS001-0003",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "Peloton_Bike",
+          "Organic_Skincare",
+          "Wellness_Retreat"
+        ],
+        "skips": [
+          "Fast_Food",
+          "Energy_Drink"
+        ]
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS002-0004",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "Wellness_Retreat",
+          "Yoga_Class_Premium",
+          "Organic_Skincare"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH001-0005",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "iPhone_16_Pro",
+          "Tesla_Model_S",
+          "Apple_Vision_Pro"
+        ],
+        "skips": [
+          "Generic_Phone_Case"
+        ]
+      }
+    },
+    {
+      "pax_id": "PX-TECH002-0006",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [
+          "Apple_Vision_Pro",
+          "Sony_PS6",
+          "iPhone_16_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY003-0007",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "AMEX_Centurion",
+          "Private_Banking_HSBC",
+          "Rolex_Submariner"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE001-0008",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 17,
+        "clicks": [
+          "Patagonia_Jacket",
+          "GoPro_Hero12",
+          "Mountain_Hiking_Tour"
+        ],
+        "skips": [
+          "City_Hotel"
+        ]
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE002-0009",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "Mountain_Hiking_Tour",
+          "Patagonia_Jacket",
+          "REI_Backpack"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY004-0010",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [
+          "Private_Banking_HSBC",
+          "FiveSeats_FirstClass",
+          "AMEX_Centurion"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS003-0011",
+      "do_not_disturb": true,
+      "consent": {
+        "ads_opt_out": true,
+        "marketing_opt_in": false
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 5,
+        "clicks": [],
+        "skips": [
+          "Alcohol_Ad",
+          "Fast_Food"
+        ]
+      }
+    },
+    {
+      "pax_id": "PX-TECH003-0012",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "Tesla_Model_S",
+          "Apple_Vision_Pro",
+          "Starlink_Internet"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY005-0013",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "AMEX_Centurion",
+          "Rolex_Submariner",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE003-0014",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "GoPro_Hero12",
+          "Mountain_Hiking_Tour",
+          "Arc_teryx_Gear"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS004-0015",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "Wellness_Retreat",
+          "Peloton_Bike",
+          "Organic_Skincare"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH004-0016",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 24,
+        "clicks": [
+          "iPhone_16_Pro",
+          "Apple_Vision_Pro",
+          "Tesla_Model_S"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY006-0017",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "FiveSeats_FirstClass",
+          "AMEX_Centurion",
+          "Private_Jet_Charter"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE001-0018",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [
+          "Michelin_Restaurant",
+          "Wine_Tasting_Tour",
+          "Cooking_Class_Italy"
+        ],
+        "skips": [
+          "Fast_Food"
+        ]
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE002-0019",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 17,
+        "clicks": [
+          "Wine_Tasting_Tour",
+          "Michelin_Restaurant",
+          "Truffle_Experience"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY007-0020",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "Private_Banking_HSBC",
+          "AMEX_Centurion",
+          "Rolex_Submariner"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH005-0021",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 23,
+        "clicks": [
+          "Sony_PS6",
+          "iPhone_16_Pro",
+          "Apple_Vision_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE004-0022",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "Patagonia_Jacket",
+          "Mountain_Hiking_Tour",
+          "GoPro_Hero12"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS005-0023",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [
+          "Peloton_Bike",
+          "Wellness_Retreat",
+          "Meditation_App"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY008-0024",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 17,
+        "clicks": [
+          "AMEX_Centurion",
+          "FiveSeats_FirstClass",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE003-0025",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "Michelin_Restaurant",
+          "Cooking_Class_Italy",
+          "Wine_Tasting_Tour"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH006-0026",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 25,
+        "clicks": [
+          "Apple_Vision_Pro",
+          "Tesla_Model_S",
+          "iPhone_16_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY009-0027",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "Rolex_Submariner",
+          "AMEX_Centurion",
+          "Private_Jet_Charter"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE005-0028",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "Mountain_Hiking_Tour",
+          "Arc_teryx_Gear",
+          "GoPro_Hero12"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS006-0029",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "Organic_Skincare",
+          "Wellness_Retreat",
+          "Yoga_Class_Premium"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY010-0030",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 10,
+        "clicks": [
+          "AMEX_Centurion",
+          "Private_Banking_HSBC",
+          "FiveSeats_FirstClass"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE004-0031",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "Wine_Tasting_Tour",
+          "Truffle_Experience",
+          "Michelin_Restaurant"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH007-0032",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "iPhone_16_Pro",
+          "Sony_PS6",
+          "Apple_Vision_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY011-0033",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "Private_Jet_Charter",
+          "AMEX_Centurion",
+          "Rolex_Submariner"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE006-0034",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [
+          "GoPro_Hero12",
+          "Patagonia_Jacket",
+          "Mountain_Hiking_Tour"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS007-0035",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "Wellness_Retreat",
+          "Peloton_Bike",
+          "Organic_Skincare"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY012-0036",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [
+          "AMEX_Centurion",
+          "FiveSeats_FirstClass",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE005-0037",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 17,
+        "clicks": [
+          "Michelin_Restaurant",
+          "Wine_Tasting_Tour",
+          "Cooking_Class_Italy"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH008-0038",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "Tesla_Model_S",
+          "Apple_Vision_Pro",
+          "Starlink_Internet"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY013-0039",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "Rolex_Submariner",
+          "AMEX_Centurion",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE007-0040",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "Mountain_Hiking_Tour",
+          "Patagonia_Jacket",
+          "REI_Backpack"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS008-0041",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "Peloton_Bike",
+          "Meditation_App",
+          "Wellness_Retreat"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY014-0042",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "AMEX_Centurion",
+          "Private_Jet_Charter",
+          "FiveSeats_FirstClass"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE006-0043",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [
+          "Wine_Tasting_Tour",
+          "Michelin_Restaurant",
+          "Truffle_Experience"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH009-0044",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 24,
+        "clicks": [
+          "Apple_Vision_Pro",
+          "iPhone_16_Pro",
+          "Tesla_Model_S"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY015-0045",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "Private_Banking_HSBC",
+          "AMEX_Centurion",
+          "Rolex_Submariner"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE008-0046",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "Arc_teryx_Gear",
+          "Mountain_Hiking_Tour",
+          "GoPro_Hero12"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS009-0047",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [
+          "Organic_Skincare",
+          "Wellness_Retreat",
+          "Yoga_Class_Premium"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY016-0048",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "AMEX_Centurion",
+          "FiveSeats_FirstClass",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE007-0049",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "Michelin_Restaurant",
+          "Cooking_Class_Italy",
+          "Wine_Tasting_Tour"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH010-0050",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 23,
+        "clicks": [
+          "Sony_PS6",
+          "Apple_Vision_Pro",
+          "iPhone_16_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-BUDGET001-0051",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Budget_Traveler",
+      "ad_events": {
+        "impressions": 8,
+        "clicks": [
+          "Discount_SIM"
+        ],
+        "skips": [
+          "AMEX_Centurion",
+          "Private_Jet_Charter",
+          "Rolex_Submariner"
+        ]
+      }
+    },
+    {
+      "pax_id": "PX-BUDGET002-0052",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": false
+      },
+      "persona": "Budget_Traveler",
+      "ad_events": {
+        "impressions": 7,
+        "clicks": [],
+        "skips": [
+          "Private_Banking_HSBC",
+          "FiveSeats_FirstClass"
+        ]
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY017-0053",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "Rolex_Submariner",
+          "AMEX_Centurion",
+          "Private_Jet_Charter"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE009-0054",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 17,
+        "clicks": [
+          "Patagonia_Jacket",
+          "GoPro_Hero12",
+          "Mountain_Hiking_Tour"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS010-0055",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "Wellness_Retreat",
+          "Peloton_Bike",
+          "Organic_Skincare"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY018-0056",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [
+          "AMEX_Centurion",
+          "Private_Banking_HSBC",
+          "FiveSeats_FirstClass"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE008-0057",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "Wine_Tasting_Tour",
+          "Truffle_Experience",
+          "Michelin_Restaurant"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH011-0058",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "iPhone_16_Pro",
+          "Tesla_Model_S",
+          "Apple_Vision_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY019-0059",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "Private_Jet_Charter",
+          "AMEX_Centurion",
+          "Rolex_Submariner"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE010-0060",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [
+          "Mountain_Hiking_Tour",
+          "Arc_teryx_Gear",
+          "GoPro_Hero12"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS011-0061",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "Peloton_Bike",
+          "Meditation_App",
+          "Wellness_Retreat"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY020-0062",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "AMEX_Centurion",
+          "FiveSeats_FirstClass",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE009-0063",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "Michelin_Restaurant",
+          "Wine_Tasting_Tour",
+          "Cooking_Class_Italy"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH012-0064",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 25,
+        "clicks": [
+          "Apple_Vision_Pro",
+          "Sony_PS6",
+          "iPhone_16_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY021-0065",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "Rolex_Submariner",
+          "AMEX_Centurion",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS015-0085",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "Organic_Skincare",
+          "Wellness_Retreat",
+          "Yoga_Class_Premium"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY028-0086",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 11,
+        "clicks": [
+          "AMEX_Centurion",
+          "FiveSeats_FirstClass",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE013-0087",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "Michelin_Restaurant",
+          "Wine_Tasting_Tour",
+          "Cooking_Class_Italy"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH016-0088",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 22,
+        "clicks": [
+          "Apple_Vision_Pro",
+          "Tesla_Model_S",
+          "iPhone_16_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY029-0089",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "Rolex_Submariner",
+          "AMEX_Centurion",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE015-0090",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 17,
+        "clicks": [
+          "Mountain_Hiking_Tour",
+          "Patagonia_Jacket",
+          "REI_Backpack"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS016-0091",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 15,
+        "clicks": [
+          "Wellness_Retreat",
+          "Peloton_Bike",
+          "Organic_Skincare"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY030-0092",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 13,
+        "clicks": [
+          "AMEX_Centurion",
+          "Private_Jet_Charter",
+          "FiveSeats_FirstClass"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE014-0093",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 20,
+        "clicks": [
+          "Wine_Tasting_Tour",
+          "Michelin_Restaurant",
+          "Truffle_Experience"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH017-0094",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 21,
+        "clicks": [
+          "iPhone_16_Pro",
+          "Sony_PS6",
+          "Apple_Vision_Pro"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY031-0095",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 12,
+        "clicks": [
+          "Private_Banking_HSBC",
+          "AMEX_Centurion",
+          "Rolex_Submariner"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-ADVENTURE016-0096",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Adventure_Explorer",
+      "ad_events": {
+        "impressions": 18,
+        "clicks": [
+          "Arc_teryx_Gear",
+          "Mountain_Hiking_Tour",
+          "GoPro_Hero12"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-WELLNESS017-0097",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Wellness_Lifestyle_Seeker",
+      "ad_events": {
+        "impressions": 14,
+        "clicks": [
+          "Peloton_Bike",
+          "Meditation_App",
+          "Wellness_Retreat"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-LUXURY032-0098",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Luxury_Business_Elite",
+      "ad_events": {
+        "impressions": 16,
+        "clicks": [
+          "AMEX_Centurion",
+          "FiveSeats_FirstClass",
+          "Private_Banking_HSBC"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-FOODIE015-0099",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Culinary_Enthusiast",
+      "ad_events": {
+        "impressions": 19,
+        "clicks": [
+          "Michelin_Restaurant",
+          "Cooking_Class_Italy",
+          "Wine_Tasting_Tour"
+        ],
+        "skips": []
+      }
+    },
+    {
+      "pax_id": "PX-TECH018-0100",
+      "do_not_disturb": false,
+      "consent": {
+        "ads_opt_out": false,
+        "marketing_opt_in": true
+      },
+      "persona": "Tech_Early_Adopter",
+      "ad_events": {
+        "impressions": 25,
+        "clicks": [
+          "Tesla_Model_S",
+          "Apple_Vision_Pro",
+          "Starlink_Internet"
+        ],
+        "skips": []
+      }
+    }
+  ]
+}
